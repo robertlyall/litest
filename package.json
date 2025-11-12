@@ -1,0 +1,21 @@
+{
+  "author": "Robert Lyall",
+  "dependencies": {
+    "@lit-labs/ssr": "^3.3.1",
+    "@lit-labs/ssr-client": "^1.1.7",
+    "@types/node": "^24.10.1",
+    "lit": "^3.3.1",
+    "vite": "^7.2.2",
+    "vite-plugin-externalize-deps": "^0.10.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  },
+  "name": "litest",
+  "scripts": {
+    "build": "pnpm build:browser && pnpm build:server && pnpm build:support",
+    "build:browser": "BUILD_TARGET=browser vite build",
+    "build:server": "BUILD_TARGET=server vite build",
+    "build:support": "BUILD_TARGET=support vite build"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
